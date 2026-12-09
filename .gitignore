@@ -1,0 +1,57 @@
+# Environments, Python installation metadata and caches.
+.venv/
+/environments/*/.venv
+__pycache__/
+*.py[cod]
+*.egg-info/
+.cache/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.uv-cache/
+.coverage
+.coverage.*
+coverage.xml
+htmlcov/
+
+# External data and generated outputs are never submission sources.
+/data/
+/runs/
+/artifacts/
+/checkpoints/
+/outputs/
+/build/
+/dist/
+*.log
+*.pt
+*.pth
+*.onnx
+*.safetensors
+
+# Model weights are distributed as Release assets, never Git blobs.
+/models/weights/
+
+# Local secrets, editor settings and OS metadata.
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+Desktop.ini
+*~
+
+# Generated archives and documents.
+*.zip
+*.7z
+*.tar.gz
+*.pdf
+*.aux
+*.fdb_latexmk
+*.fls
+*.synctex.gz
+*.toc
+*.out

@@ -1,0 +1,114 @@
+{
+  "schema": "final-raw-local-cloud-reference-1",
+  "seed": 2607,
+  "inventory_sha256": "895ea69dfc02ff6d50aeb5757de68ebd0e9c3d529ca143e44c048e5044c1e700",
+  "kept_sha256": "a657a225134fdb3dbd3d5384e908316c5b1dc84a09843825dcb91d214f343d23",
+  "split_manifest_sha256": "15ef4965ffb6b59471fd49dea32049c75bcf7bf422c48aa9df1396c4b3eb868e",
+  "split_files_sha256": {
+    "all.jsonl": "644ae837741685923cb4b0050b1d5388bd5eaee0982afccb01ad1e8194484237",
+    "train.jsonl": "1ebe2d14c6f305b87673dbaaee90e39d2c73dd703e81b83ed1deb5e3fa5b4ee1",
+    "val.jsonl": "4c4a602603fe907929edd62c14fdbdabd24984061fca639acfeaaecedabfc859",
+    "test.jsonl": "cfa2bdf2ddd288263eaca364bdf1629e6e9491da4f4d9c5dee5c40f38ba30fa7"
+  },
+  "implementation_sha256": {
+    "scripts/data/prepare_raw_release.py": "9486f4646d48954b20352cfd655c3cad2ba6ae2d3182998dedd9696ea4925c43",
+    "src/training/data/raw_scope.py": "322d056c30bd64eeac03c45d730b167753155190cb46215d34d024ea28c3dedc",
+    "src/training/data/raw_quality.py": "32dfa38953b0510240e804d9cabe7f2501995a57951c68535af9fdfce0703978",
+    "src/training/data/split_raw.py": "2b0aa7c17d029bd2d636acf5b060358f10e14e83d7fd3313d558652395b1f91a"
+  },
+  "input_counts": {
+    "total": 400546,
+    "kept": 391284,
+    "excluded": 9262
+  },
+  "by_dataset": {
+    "ccpd": {
+      "excluded": 7092,
+      "kept": 347921
+    },
+    "ccpd-green": {
+      "kept": 11729,
+      "excluded": 47
+    },
+    "crpd": {
+      "kept": 31634,
+      "excluded": 2123
+    }
+  },
+  "statistics": {
+    "totals": {
+      "images": 391284,
+      "blue": 379105,
+      "yellow-single": 6109,
+      "green": 11729
+    },
+    "groups": 237646,
+    "largest_group": 76,
+    "by_split": {
+      "train": {
+        "images": 313028,
+        "blue": 303285,
+        "yellow-single": 4887,
+        "green": 9383
+      },
+      "val": {
+        "images": 39128,
+        "blue": 37910,
+        "yellow-single": 611,
+        "green": 1173
+      },
+      "test": {
+        "images": 39128,
+        "blue": 37910,
+        "yellow-single": 611,
+        "green": 1173
+      }
+    },
+    "target_ratios": {
+      "train": 0.8,
+      "val": 0.1,
+      "test": 0.1
+    },
+    "actual_ratios": {
+      "train": {
+        "images": 0.8000020445507611,
+        "blue": 0.8000026377916408,
+        "yellow-single": 0.7999672614175806,
+        "green": 0.7999829482479325
+      },
+      "val": {
+        "images": 0.09999897772461946,
+        "blue": 0.09999868110417959,
+        "yellow-single": 0.10001636929120969,
+        "green": 0.10000852587603376
+      },
+      "test": {
+        "images": 0.09999897772461946,
+        "blue": 0.09999868110417959,
+        "yellow-single": 0.10001636929120969,
+        "green": 0.10000852587603376
+      }
+    },
+    "absent_strata": [],
+    "grouping": "exact image SHA256 or same known plate text, transitive whole-scene components",
+    "limitation": "Grouped constraints can prevent exact ratios; near duplicates are not detected"
+  },
+  "retained_partial_annotations": {},
+  "confirmed_negative_images": {
+    "train": 2414,
+    "val": 300,
+    "test": 301
+  },
+  "prior_manual_exclusions_used": false,
+  "complete_official_source_scope": true,
+  "filter_policy": "raw-single-row-quality-neardup-rules-v8",
+  "near_duplicate_environment": {
+    "method": "phash64-r2-dhash128-r6-rgb32-mae4-p99-24-audit160-crops-v2",
+    "opencv": "4.14.0",
+    "numpy": "2.5.4",
+    "pillow": "12.3.0"
+  },
+  "rule": "whole source scene: white, double-row, any character outside vocabulary65, empty CRPD annotation or any missing plate text or any corner outside [0,width-1] x [0,height-1]; invalid text length/positions/color-length, invalid quad, conflicting byte-copy labels, or verified perceptual near duplicates; byte-identical copies follow; official CCPD negatives retained",
+  "partial_policy": "Preserved with partial status; never automatically treated as negative",
+  "cloud_contract": "Independent original downloads; identical source member paths/bytes/labels, scripts and seed; abort on mismatch"
+}

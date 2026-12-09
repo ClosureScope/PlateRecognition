@@ -1,0 +1,11 @@
+{
+  "schema": "detector-input-policy-1",
+  "name": "long-edge960-overlap-tiles960-test-inference-v2",
+  "tile_phases": ["test", "inference"],
+  "tile_size": 960,
+  "overlap": 256,
+  "whole_scene_long_edge": 960,
+  "whole_scene_fallback": true,
+  "merge_iou": 0.5,
+  "max_detections": 3000
+}

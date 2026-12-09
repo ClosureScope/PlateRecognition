@@ -1,0 +1,258 @@
+{
+  "schema": "final-training-recipe-1",
+  "status": "reproducible-yolo-color-svtr-source-package",
+  "seed": 2607,
+  "device": "cuda",
+  "threads": 2,
+  "scope": {
+    "colors": [
+      "blue",
+      "green",
+      "yellow"
+    ],
+    "vocabulary": [
+      "0",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "H",
+      "J",
+      "K",
+      "L",
+      "M",
+      "N",
+      "P",
+      "Q",
+      "R",
+      "S",
+      "T",
+      "U",
+      "V",
+      "W",
+      "X",
+      "Y",
+      "Z",
+      "云",
+      "京",
+      "冀",
+      "吉",
+      "宁",
+      "川",
+      "新",
+      "晋",
+      "桂",
+      "沪",
+      "津",
+      "浙",
+      "渝",
+      "湘",
+      "琼",
+      "甘",
+      "皖",
+      "粤",
+      "苏",
+      "蒙",
+      "藏",
+      "豫",
+      "贵",
+      "赣",
+      "辽",
+      "鄂",
+      "闽",
+      "陕",
+      "青",
+      "鲁",
+      "黑"
+    ],
+    "ctc_classes": 66,
+    "layouts": [
+      "single"
+    ],
+    "excluded_characters": [
+      "警",
+      "学",
+      "挂"
+    ],
+    "prior_manual_exclusions_used": false,
+    "exclusion_policy": "raw-single-row-quality-neardup-rules-v8",
+    "exclude_empty_annotations": true,
+    "exclude_missing_plate_text": true,
+    "excluded_plate_types": [
+      "white",
+      "double-row"
+    ],
+    "exclude_outside_vocabulary": true,
+    "exclude_out_of_bounds_corners": true,
+    "corner_bounds": "0 <= x <= width-1 and 0 <= y <= height-1; any target excludes whole scene"
+  },
+  "data": {
+    "origin": "fresh original CCPD, CRPD, CCPD-green downloads",
+    "split": "split:manifest.json",
+    "ratios": {
+      "train": 0.8,
+      "val": 0.1,
+      "test": 0.1
+    },
+    "strata": [
+      "blue",
+      "yellow-single",
+      "green"
+    ],
+    "seed": 2607,
+    "algorithm": "grouped-three-strata-single-row-greedy-v2",
+    "cloud_local": "same pinned inventory and split manifest SHA256",
+    "prepared_release": null,
+    "explicit_exclusions": null
+  },
+  "input": {
+    "resize": false,
+    "batch_alignment": "pad only",
+    "rectification": "original source sampling scale; warp resamples pixels"
+  },
+  "training_control": "configs/training-control.json",
+  "classification": {
+    "batch_size": 64,
+    "loader_workers": 4,
+    "pin_memory": true,
+    "augment_real": true,
+    "dynamic_synthetic": false,
+    "augmentation": {
+      "brightness": [
+        0.95,
+        1.05
+      ],
+      "exposure_ev": [
+        -0.1,
+        0.1
+      ],
+      "contrast": [
+        0.94,
+        1.06
+      ],
+      "white_balance": [
+        0.97,
+        1.03
+      ],
+      "saturation": [
+        0.94,
+        1.06
+      ],
+      "max_clipped_fraction_increase": 0.02,
+      "max_background_value_change": 0.08,
+      "max_background_hue_change_degrees": 5,
+      "max_background_saturation_change": 0.05
+    },
+    "real_classes": [
+      "blue",
+      "green",
+      "yellow"
+    ],
+    "quotas": {
+      "color": {
+        "real:blue": "eligible_real_train_yellow_plate_count",
+        "real:green": "eligible_real_train_yellow_plate_count",
+        "real:yellow": "eligible_real_train_yellow_plate_count"
+      }
+    },
+    "quota_policy": "Color only: all eligible real yellow TRAIN plates each epoch; sample the same number of blue and green TRAIN plates without replacement; redraw blue/green each epoch.",
+    "color_sampling": {
+      "samples_per_epoch": {
+        "operation": "multiply",
+        "factor": 3,
+        "value": "eligible_real_train_yellow_plate_count"
+      },
+      "synthetic": false,
+      "split": "train",
+      "replacement_within_epoch": false,
+      "redraw_each_epoch": true,
+      "yellow_layouts": [
+        "single"
+      ],
+      "validation": "complete eligible single-row real VAL; no augmentation or resampling",
+      "schema": "final-color-yellow-train-balanced-v1",
+      "reference_color": "yellow",
+      "sample_unit": "parent_plate",
+      "samples_per_color": "eligible_real_train_yellow_plate_count",
+      "yellow_selection": "all eligible real TRAIN yellow parent plates every epoch",
+      "blue_green_selection": "random without replacement each epoch",
+      "epoch_seed": "seed + epoch - 1",
+      "sampler": "plate_recognition.training.data.color_sampling.ColorEpochBatches",
+      "insufficient_pool": "error; never repeat plates or use VAL/TEST"
+    },
+    "physical_batch_size": 64,
+    "validation_workers": 4,
+    "compact_metadata": true
+  },
+  "ocr": {
+    "architectures": [
+      "svtr"
+    ],
+    "batch_size": 64,
+    "accumulation": 1,
+    "parent_draws": 0,
+    "real_sampling": "natural",
+    "loader_workers": 2,
+    "validation_workers": 2,
+    "pin_memory": true,
+    "compact_metadata": true,
+    "dynamic_synthetic": true,
+    "real_augmentation": true,
+    "fixed_pool_sampling": {
+      "province_parents": {
+        "皖": 3000,
+        "川": 3000,
+        "苏": 3000
+      },
+      "retain_all_other_real_parents": false,
+      "schema": "final-ocr-dynamic-real-fivefold-single-row-v3",
+      "seed": 2607,
+      "redraw_real_each_epoch": true,
+      "replacement_within_epoch": false,
+      "usage_aware": true,
+      "epoch_seed": "seed + epoch - 1",
+      "synthetic_membership": "usage-aware one of five candidates per reference parent each epoch",
+      "sampler": "plate_recognition.training.data.ocr_sampling.OCREpochSampler",
+      "synthetic_pool_multiplier": 5,
+      "synthetic_epoch_budget": "unchanged reference parent count and OCR row count",
+      "synthetic_seed": "seed + 400001 + epoch - 1",
+      "A_occurrences": 7000,
+      "joint_constraints": true
+    },
+    "pool": null,
+    "pool_policy": "fresh ordinary single-row pool required; no historical dataset/pool manifests",
+    "synthetic_generation": {
+      "config": "configs/ocr-synthetic.json",
+      "entrypoint": "scripts/data/generate_ocr_synthetic.py",
+      "status": "fivefold_clean_pool_completed_independently_reproduced",
+      "seed": 2607
+    },
+    "physical_batch_size": 4
+  },
+  "detector": {
+    "architecture": "yolo11s-pose-p2",
+    "initialization": "models/manifests/generic/yolo11s-pose-coco.json",
+    "batch_policy": "configs/yolo-batches.json",
+    "sampling": "configs/yolo-sampling.json",
+    "effective_batch_size": 64,
+    "precision": "bf16",
+    "device": "cuda:0",
+    "long_edge": 960,
+    "threads": 1,
+    "input_workers": 6,
+    "input_prefetch": 2,
+    "validation_batch_size": 64
+  }
+}

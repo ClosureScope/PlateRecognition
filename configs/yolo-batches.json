@@ -1,0 +1,10 @@
+{
+  "schema": "native-bf16-shape-batches-1",
+  "precision": "bf16",
+  "effective_batch": 64,
+  "fallback_batch": 1,
+  "batches": {
+    "960x540": 1
+  },
+  "note": "Portable conservative default; NOT a measured capacity receipt. Same effective batch64; benchmark target GPU before increasing physical batches."
+}

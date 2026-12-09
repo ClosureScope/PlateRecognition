@@ -1,0 +1,10 @@
+{
+  "schema": "current-test-pointer-1",
+  "state": "current",
+  "version": "inference-20261117-boundary-v1",
+  "metrics": "docs/metrics/test_metrics.json",
+  "metrics_sha256": "32526eebcd0d2f1ad565f6926a20e47a9363bf088dd76ee01e5178beaf9319be",
+  "run": "runs/CURRENT-TEST-20261117-boundary-v1",
+  "protocol_sha256": "740107438e32f1073e9d312af54e29d192f8bc00854df81934eaeec074f13d76",
+  "records_sha256": "2fffefea4e262d1807d4d2431d3159916080ff028947198ce53fc70c625d4fcd"
+}

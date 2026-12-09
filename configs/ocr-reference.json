@@ -1,0 +1,340 @@
+{
+  "schema": "final-svtr-ocr-reference-v1",
+  "source_contract_sha256": "9e82e5a7bf62b4508f0f3b95c3dd631a6c48fc9060059f1d3cd3a47efbafc65e",
+  "expected": {
+    "parent_count": 41485,
+    "epoch_parent_count": 8297,
+    "real_parent_count": 33248,
+    "frequencies": {
+      "0": {
+        "real": 13427,
+        "synthetic": 0,
+        "mixed": 13427
+      },
+      "1": {
+        "real": 12633,
+        "synthetic": 0,
+        "mixed": 12633
+      },
+      "2": {
+        "real": 12313,
+        "synthetic": 0,
+        "mixed": 12313
+      },
+      "3": {
+        "real": 11751,
+        "synthetic": 0,
+        "mixed": 11751
+      },
+      "4": {
+        "real": 3284,
+        "synthetic": 6716,
+        "mixed": 10000
+      },
+      "5": {
+        "real": 12807,
+        "synthetic": 0,
+        "mixed": 12807
+      },
+      "6": {
+        "real": 13766,
+        "synthetic": 0,
+        "mixed": 13766
+      },
+      "7": {
+        "real": 12151,
+        "synthetic": 0,
+        "mixed": 12151
+      },
+      "8": {
+        "real": 14540,
+        "synthetic": 0,
+        "mixed": 14540
+      },
+      "9": {
+        "real": 13589,
+        "synthetic": 0,
+        "mixed": 13589
+      },
+      "A": {
+        "real": 7000,
+        "synthetic": 0,
+        "mixed": 7000
+      },
+      "B": {
+        "real": 6354,
+        "synthetic": 0,
+        "mixed": 6354
+      },
+      "C": {
+        "real": 5979,
+        "synthetic": 0,
+        "mixed": 5979
+      },
+      "D": {
+        "real": 5307,
+        "synthetic": 0,
+        "mixed": 5307
+      },
+      "E": {
+        "real": 4533,
+        "synthetic": 565,
+        "mixed": 5098
+      },
+      "F": {
+        "real": 3965,
+        "synthetic": 1133,
+        "mixed": 5098
+      },
+      "G": {
+        "real": 3445,
+        "synthetic": 1653,
+        "mixed": 5098
+      },
+      "H": {
+        "real": 3380,
+        "synthetic": 1718,
+        "mixed": 5098
+      },
+      "J": {
+        "real": 3403,
+        "synthetic": 1695,
+        "mixed": 5098
+      },
+      "K": {
+        "real": 3208,
+        "synthetic": 1890,
+        "mixed": 5098
+      },
+      "L": {
+        "real": 3008,
+        "synthetic": 2090,
+        "mixed": 5098
+      },
+      "M": {
+        "real": 3022,
+        "synthetic": 2076,
+        "mixed": 5098
+      },
+      "N": {
+        "real": 3580,
+        "synthetic": 1518,
+        "mixed": 5098
+      },
+      "P": {
+        "real": 2411,
+        "synthetic": 2687,
+        "mixed": 5098
+      },
+      "Q": {
+        "real": 2649,
+        "synthetic": 2449,
+        "mixed": 5098
+      },
+      "R": {
+        "real": 2388,
+        "synthetic": 2710,
+        "mixed": 5098
+      },
+      "S": {
+        "real": 2489,
+        "synthetic": 2609,
+        "mixed": 5098
+      },
+      "T": {
+        "real": 1931,
+        "synthetic": 3167,
+        "mixed": 5098
+      },
+      "U": {
+        "real": 1629,
+        "synthetic": 3468,
+        "mixed": 5097
+      },
+      "V": {
+        "real": 1835,
+        "synthetic": 3263,
+        "mixed": 5098
+      },
+      "W": {
+        "real": 1806,
+        "synthetic": 3292,
+        "mixed": 5098
+      },
+      "X": {
+        "real": 1961,
+        "synthetic": 3137,
+        "mixed": 5098
+      },
+      "Y": {
+        "real": 2035,
+        "synthetic": 3062,
+        "mixed": 5097
+      },
+      "Z": {
+        "real": 2096,
+        "synthetic": 3002,
+        "mixed": 5098
+      },
+      "云": {
+        "real": 443,
+        "synthetic": 557,
+        "mixed": 1000
+      },
+      "京": {
+        "real": 974,
+        "synthetic": 26,
+        "mixed": 1000
+      },
+      "冀": {
+        "real": 997,
+        "synthetic": 3,
+        "mixed": 1000
+      },
+      "吉": {
+        "real": 487,
+        "synthetic": 513,
+        "mixed": 1000
+      },
+      "宁": {
+        "real": 435,
+        "synthetic": 565,
+        "mixed": 1000
+      },
+      "川": {
+        "real": 3000,
+        "synthetic": 0,
+        "mixed": 3000
+      },
+      "新": {
+        "real": 501,
+        "synthetic": 499,
+        "mixed": 1000
+      },
+      "晋": {
+        "real": 609,
+        "synthetic": 391,
+        "mixed": 1000
+      },
+      "桂": {
+        "real": 571,
+        "synthetic": 429,
+        "mixed": 1000
+      },
+      "沪": {
+        "real": 1846,
+        "synthetic": 0,
+        "mixed": 1846
+      },
+      "津": {
+        "real": 835,
+        "synthetic": 165,
+        "mixed": 1000
+      },
+      "浙": {
+        "real": 2279,
+        "synthetic": 0,
+        "mixed": 2279
+      },
+      "渝": {
+        "real": 1045,
+        "synthetic": 0,
+        "mixed": 1045
+      },
+      "湘": {
+        "real": 977,
+        "synthetic": 23,
+        "mixed": 1000
+      },
+      "琼": {
+        "real": 378,
+        "synthetic": 622,
+        "mixed": 1000
+      },
+      "甘": {
+        "real": 514,
+        "synthetic": 486,
+        "mixed": 1000
+      },
+      "皖": {
+        "real": 3000,
+        "synthetic": 0,
+        "mixed": 3000
+      },
+      "粤": {
+        "real": 2273,
+        "synthetic": 0,
+        "mixed": 2273
+      },
+      "苏": {
+        "real": 3000,
+        "synthetic": 0,
+        "mixed": 3000
+      },
+      "蒙": {
+        "real": 611,
+        "synthetic": 389,
+        "mixed": 1000
+      },
+      "藏": {
+        "real": 374,
+        "synthetic": 626,
+        "mixed": 1000
+      },
+      "豫": {
+        "real": 1526,
+        "synthetic": 0,
+        "mixed": 1526
+      },
+      "贵": {
+        "real": 500,
+        "synthetic": 500,
+        "mixed": 1000
+      },
+      "赣": {
+        "real": 1050,
+        "synthetic": 0,
+        "mixed": 1050
+      },
+      "辽": {
+        "real": 268,
+        "synthetic": 732,
+        "mixed": 1000
+      },
+      "鄂": {
+        "real": 1004,
+        "synthetic": 0,
+        "mixed": 1004
+      },
+      "闽": {
+        "real": 1101,
+        "synthetic": 0,
+        "mixed": 1101
+      },
+      "陕": {
+        "real": 683,
+        "synthetic": 317,
+        "mixed": 1000
+      },
+      "青": {
+        "real": 67,
+        "synthetic": 933,
+        "mixed": 1000
+      },
+      "鲁": {
+        "real": 1421,
+        "synthetic": 0,
+        "mixed": 1421
+      },
+      "黑": {
+        "real": 479,
+        "synthetic": 521,
+        "mixed": 1000
+      }
+    },
+    "real_parent_ids_sha256": "5d6271c30da1d91c868fc72e1f85424f55d3d11e97dc5939f1cafe639903f2fd",
+    "labels_sha256": "a524b6e1378aaef5f18ab7f48a8edf1acfc8bfba79acc4c579dce1a0112e6f74",
+    "plan_manifest_sha256": "8434db7dbea4f06ca55e5f552ef829ab15491a5b49588559c82902413cc13ac9"
+  },
+  "note": "Frozen numerical/image-label reference only; historical source identity is not asserted for this extracted package."
+}

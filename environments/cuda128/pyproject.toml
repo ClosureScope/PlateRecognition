@@ -1,0 +1,23 @@
+[project]
+name = "plate-recognition-cuda128-environment"
+version = "0.1.0"
+requires-python = ">=3.12,<3.13"
+dependencies = ["plate-recognition", "pytest>=8.3,<10", "ruff>=0.11,<1"]
+
+[dependency-groups]
+neural = ["torch==2.7.1", "torchvision==0.22.1", "ultralytics==8.3.233"]
+
+[tool.uv]
+exclude-dependencies = ["opencv-python"]
+package = false
+required-version = ">=0.11.28"
+
+[tool.uv.sources]
+plate-recognition = { path = "../..", editable = true }
+torch = { index = "pytorch-cu128" }
+torchvision = { index = "pytorch-cu128" }
+
+[[tool.uv.index]]
+name = "pytorch-cu128"
+url = "https://download.pytorch.org/whl/cu128"
+explicit = true

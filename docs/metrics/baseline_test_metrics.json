@@ -1,0 +1,620 @@
+{
+  "schema": "saved-baseline-test-1",
+  "models": {
+    "hyperlpr3": {
+      "source_summary_sha256": "63f47d00cf631721596e3f098863fa8ab2d8c652ecfa5788f6415b730f6f326b",
+      "summary": {
+        "model": "hyperlpr3",
+        "type": "system",
+        "state": "completed",
+        "split": "test",
+        "expected_scenes": 39128,
+        "processed_scenes": 39128,
+        "spec": {
+          "type": "system",
+          "official": "https://github.com/szad670401/HyperLPR",
+          "version": "hyperlpr3==0.1.3 official 20230229 ONNX; official high detection level (640)",
+          "detect_level": 1
+        },
+        "metrics": {
+          "overall": {
+            "scenes": 39128,
+            "targets": 39694,
+            "correct": 31738,
+            "failures": 0,
+            "empty": 0,
+            "exact_match": 0.7995666851413312,
+            "outputs": 39578,
+            "localized": 38402,
+            "recall": 0.7995666851413312,
+            "precision": 0.8019101521047046,
+            "scene_correct": 30522,
+            "scene_all_correct": 0.7800552034348804
+          },
+          "by_color": {
+            "blue": {
+              "scenes": 37100,
+              "targets": 37910,
+              "correct": 30108,
+              "failures": 0,
+              "empty": 0,
+              "exact_match": 0.7941967818517541,
+              "outputs": 36637,
+              "localized": 36637,
+              "recall": 0.7941967818517541,
+              "precision": 0.821792177307094,
+              "scene_correct": 28713,
+              "scene_all_correct": 0.7739353099730458
+            },
+            "green": {
+              "scenes": 1173,
+              "targets": 1173,
+              "correct": 1078,
+              "failures": 0,
+              "empty": 0,
+              "exact_match": 0.9190110826939472,
+              "outputs": 1161,
+              "localized": 1161,
+              "recall": 0.9190110826939472,
+              "precision": 0.9285099052540913,
+              "scene_correct": 1076,
+              "scene_all_correct": 0.9173060528559249
+            },
+            "yellow": {
+              "scenes": 609,
+              "targets": 611,
+              "correct": 552,
+              "failures": 0,
+              "empty": 0,
+              "exact_match": 0.9034369885433715,
+              "outputs": 604,
+              "localized": 604,
+              "recall": 0.9034369885433715,
+              "precision": 0.9139072847682119,
+              "scene_correct": 481,
+              "scene_all_correct": 0.7898193760262726
+            },
+            "white": {
+              "scenes": 0,
+              "targets": 0,
+              "correct": 0,
+              "failures": 0,
+              "empty": 0,
+              "exact_match": null,
+              "outputs": 0,
+              "localized": 0,
+              "recall": null,
+              "precision": null,
+              "scene_correct": 0,
+              "scene_all_correct": null
+            },
+            "unknown": {
+              "scenes": 0,
+              "targets": 0,
+              "correct": 0,
+              "failures": 0,
+              "empty": 0,
+              "exact_match": null,
+              "outputs": 1176,
+              "localized": 0,
+              "recall": null,
+              "precision": 0.0,
+              "scene_correct": 0,
+              "scene_all_correct": null
+            }
+          },
+          "by_source": {
+            "ccpd": {
+              "scenes": 34797,
+              "targets": 34496,
+              "correct": 27198,
+              "failures": 0,
+              "empty": 0,
+              "exact_match": 0.7884392393320965,
+              "outputs": 33455,
+              "localized": 33245,
+              "recall": 0.7884392393320965,
+              "precision": 0.8129726498281273,
+              "scene_correct": 27357,
+              "scene_all_correct": 0.7861884645228037
+            },
+            "ccpd-green": {
+              "scenes": 1173,
+              "targets": 1173,
+              "correct": 1078,
+              "failures": 0,
+              "empty": 0,
+              "exact_match": 0.9190110826939472,
+              "outputs": 1164,
+              "localized": 1161,
+              "recall": 0.9190110826939472,
+              "precision": 0.9261168384879725,
+              "scene_correct": 1076,
+              "scene_all_correct": 0.9173060528559249
+            },
+            "crpd": {
+              "scenes": 3158,
+              "targets": 4025,
+              "correct": 3462,
+              "failures": 0,
+              "empty": 0,
+              "exact_match": 0.8601242236024844,
+              "outputs": 4959,
+              "localized": 3996,
+              "recall": 0.8601242236024844,
+              "precision": 0.6981246218995766,
+              "scene_correct": 2089,
+              "scene_all_correct": 0.6614946168461051
+            }
+          }
+        },
+        "policy": {
+          "cohort": "Complete frozen final-v8 TEST: 39128 scenes, 39694 targets; no sampling, exclusions or VAL inference",
+          "text": "Strict Unicode exact equality; no normalization, province/format priors, GT correction or TEST tuning",
+          "matching": "Text-blind maximum-cardinality polygon IoU >=0.5; all model-returned plate outputs count toward Precision, including empty text",
+          "exact_match": "Correct localized full plate numbers / all GT plates; identical denominator to e2e Recall",
+          "scene_all_correct": "Every GT plate localized and strictly correct, no extra predictions, no inference failure; empty negative scene correct only with zero outputs",
+          "failures": "Empty outputs, missing detections and per-image/per-crop failures count incorrect; CER uses empty text for failed OCR",
+          "color_precision": "Localized outputs assigned GT color without looking at text; unmatched outputs belong to unknown, also included in overall/source Precision. Color scene accuracy uses complete scenes containing that GT color",
+          "zero_support": "All requested groups retained; null metrics when denominator is zero",
+          "model_defaults": "Official preprocessing, model vocabulary, thresholds and supplied classifiers. Fixed-size official baseline resizing is explicitly retained"
+        },
+        "cohort_sha256": "9e4ca024425223b1fd77be8e1fc5aa5f4f7aa8c2316f37ecc70093a51c72fd26"
+      }
+    },
+    "ppvehicle": {
+      "source_summary_sha256": "6bbf0f1abcff75687d009c61e55c2b7d38d23aebb1ee7d8b8ef3779544a3cc54",
+      "summary": {
+        "model": "ppvehicle",
+        "type": "system",
+        "state": "completed",
+        "split": "test",
+        "expected_scenes": 39128,
+        "processed_scenes": 39128,
+        "spec": {
+          "type": "system",
+          "official": "https://github.com/PaddlePaddle/PaddleDetection/blob/release/2.8.1/deploy/pipeline/docs/tutorials/ppvehicle_plate_en.md",
+          "version": "release/2.8.1 PP-Vehicle: mot_ppyoloe_l_36e_ppvehicle + ch_PP-OCRv3_det_infer + ch_PP-OCRv3_rec_infer"
+        },
+        "metrics": {
+          "overall": {
+            "scenes": 39128,
+            "targets": 39694,
+            "correct": 27392,
+            "failures": 0,
+            "empty": 0,
+            "exact_match": 0.6900791051544314,
+            "outputs": 41292,
+            "localized": 34177,
+            "recall": 0.6900791051544314,
+            "precision": 0.6633730504698246,
+            "scene_correct": 24525,
+            "scene_all_correct": 0.6267890002044572
+          },
+          "by_color": {
+            "blue": {
+              "scenes": 37100,
+              "targets": 37910,
+              "correct": 26088,
+              "failures": 0,
+              "empty": 0,
+              "exact_match": 0.6881561593247164,
+              "outputs": 32796,
+              "localized": 32796,
+              "recall": 0.6881561593247164,
+              "precision": 0.7954628613245518,
+              "scene_correct": 23048,
+              "scene_all_correct": 0.6212398921832885
+            },
+            "green": {
+              "scenes": 1173,
+              "targets": 1173,
+              "correct": 954,
+              "failures": 0,
+              "empty": 0,
+              "exact_match": 0.8132992327365729,
+              "outputs": 991,
+              "localized": 991,
+              "recall": 0.8132992327365729,
+              "precision": 0.9626639757820383,
+              "scene_correct": 913,
+              "scene_all_correct": 0.7783461210571185
+            },
+            "yellow": {
+              "scenes": 609,
+              "targets": 611,
+              "correct": 350,
+              "failures": 0,
+              "empty": 0,
+              "exact_match": 0.5728314238952537,
+              "outputs": 390,
+              "localized": 390,
+              "recall": 0.5728314238952537,
+              "precision": 0.8974358974358975,
+              "scene_correct": 311,
+              "scene_all_correct": 0.5106732348111659
+            },
+            "white": {
+              "scenes": 0,
+              "targets": 0,
+              "correct": 0,
+              "failures": 0,
+              "empty": 0,
+              "exact_match": null,
+              "outputs": 0,
+              "localized": 0,
+              "recall": null,
+              "precision": null,
+              "scene_correct": 0,
+              "scene_all_correct": null
+            },
+            "unknown": {
+              "scenes": 0,
+              "targets": 0,
+              "correct": 0,
+              "failures": 0,
+              "empty": 0,
+              "exact_match": null,
+              "outputs": 7115,
+              "localized": 0,
+              "recall": null,
+              "precision": 0.0,
+              "scene_correct": 0,
+              "scene_all_correct": null
+            }
+          },
+          "by_source": {
+            "ccpd": {
+              "scenes": 34797,
+              "targets": 34496,
+              "correct": 23541,
+              "failures": 0,
+              "empty": 0,
+              "exact_match": 0.682426948051948,
+              "outputs": 35460,
+              "localized": 29631,
+              "recall": 0.682426948051948,
+              "precision": 0.6638747884940779,
+              "scene_correct": 21952,
+              "scene_all_correct": 0.6308589820961578
+            },
+            "ccpd-green": {
+              "scenes": 1173,
+              "targets": 1173,
+              "correct": 954,
+              "failures": 0,
+              "empty": 0,
+              "exact_match": 0.8132992327365729,
+              "outputs": 1057,
+              "localized": 991,
+              "recall": 0.8132992327365729,
+              "precision": 0.902554399243141,
+              "scene_correct": 913,
+              "scene_all_correct": 0.7783461210571185
+            },
+            "crpd": {
+              "scenes": 3158,
+              "targets": 4025,
+              "correct": 2897,
+              "failures": 0,
+              "empty": 0,
+              "exact_match": 0.719751552795031,
+              "outputs": 4775,
+              "localized": 3555,
+              "recall": 0.719751552795031,
+              "precision": 0.6067015706806282,
+              "scene_correct": 1660,
+              "scene_all_correct": 0.525649145028499
+            }
+          }
+        },
+        "policy": {
+          "cohort": "Complete frozen final-v8 TEST: 39128 scenes, 39694 targets; no sampling, exclusions or VAL inference",
+          "text": "Strict Unicode exact equality; no normalization, province/format priors, GT correction or TEST tuning",
+          "matching": "Text-blind maximum-cardinality polygon IoU >=0.5; all model-returned plate outputs count toward Precision, including empty text",
+          "exact_match": "Correct localized full plate numbers / all GT plates; identical denominator to e2e Recall",
+          "scene_all_correct": "Every GT plate localized and strictly correct, no extra predictions, no inference failure; empty negative scene correct only with zero outputs",
+          "failures": "Empty outputs, missing detections and per-image/per-crop failures count incorrect; CER uses empty text for failed OCR",
+          "color_precision": "Localized outputs assigned GT color without looking at text; unmatched outputs belong to unknown, also included in overall/source Precision. Color scene accuracy uses complete scenes containing that GT color",
+          "zero_support": "All requested groups retained; null metrics when denominator is zero",
+          "model_defaults": "Official preprocessing, model vocabulary, thresholds and supplied classifiers. Fixed-size official baseline resizing is explicitly retained"
+        },
+        "cohort_sha256": "9e4ca024425223b1fd77be8e1fc5aa5f4f7aa8c2316f37ecc70093a51c72fd26"
+      }
+    },
+    "easypr": {
+      "source_summary_sha256": "f13f6cf8609acb4c756708377f27fe7db506c6b1c74e1171d4f2d8db87090b59",
+      "summary": {
+        "model": "easypr",
+        "type": "system",
+        "state": "completed",
+        "split": "test",
+        "expected_scenes": 39128,
+        "processed_scenes": 39128,
+        "spec": {
+          "type": "system",
+          "official": "https://github.com/liuruoze/EasyPR",
+          "version": "Official master snapshot and bundled model/*.xml, no retraining"
+        },
+        "metrics": {
+          "overall": {
+            "scenes": 39128,
+            "targets": 39694,
+            "correct": 8105,
+            "failures": 0,
+            "empty": 4496,
+            "exact_match": 0.20418703078550915,
+            "outputs": 29586,
+            "localized": 24893,
+            "recall": 0.20418703078550915,
+            "precision": 0.27394713715946734,
+            "scene_correct": 7136,
+            "scene_all_correct": 0.18237579227151912
+          },
+          "by_color": {
+            "blue": {
+              "scenes": 37100,
+              "targets": 37910,
+              "correct": 7930,
+              "failures": 0,
+              "empty": 4337,
+              "exact_match": 0.2091796359799525,
+              "outputs": 24014,
+              "localized": 24014,
+              "recall": 0.2091796359799525,
+              "precision": 0.33022403597901223,
+              "scene_correct": 6717,
+              "scene_all_correct": 0.18105121293800538
+            },
+            "green": {
+              "scenes": 1173,
+              "targets": 1173,
+              "correct": 0,
+              "failures": 0,
+              "empty": 85,
+              "exact_match": 0.0,
+              "outputs": 441,
+              "localized": 441,
+              "recall": 0.0,
+              "precision": 0.0,
+              "scene_correct": 0,
+              "scene_all_correct": 0.0
+            },
+            "yellow": {
+              "scenes": 609,
+              "targets": 611,
+              "correct": 175,
+              "failures": 0,
+              "empty": 74,
+              "exact_match": 0.2864157119476268,
+              "outputs": 438,
+              "localized": 438,
+              "recall": 0.2864157119476268,
+              "precision": 0.3995433789954338,
+              "scene_correct": 134,
+              "scene_all_correct": 0.2200328407224959
+            },
+            "white": {
+              "scenes": 0,
+              "targets": 0,
+              "correct": 0,
+              "failures": 0,
+              "empty": 0,
+              "exact_match": null,
+              "outputs": 0,
+              "localized": 0,
+              "recall": null,
+              "precision": null,
+              "scene_correct": 0,
+              "scene_all_correct": null
+            },
+            "unknown": {
+              "scenes": 0,
+              "targets": 0,
+              "correct": 0,
+              "failures": 0,
+              "empty": 0,
+              "exact_match": null,
+              "outputs": 4693,
+              "localized": 0,
+              "recall": null,
+              "precision": 0.0,
+              "scene_correct": 0,
+              "scene_all_correct": null
+            }
+          },
+          "by_source": {
+            "ccpd": {
+              "scenes": 34797,
+              "targets": 34496,
+              "correct": 6598,
+              "failures": 0,
+              "empty": 3943,
+              "exact_match": 0.19126855287569575,
+              "outputs": 24887,
+              "localized": 21228,
+              "recall": 0.19126855287569575,
+              "precision": 0.2651183348736288,
+              "scene_correct": 6262,
+              "scene_all_correct": 0.17995804235997356
+            },
+            "ccpd-green": {
+              "scenes": 1173,
+              "targets": 1173,
+              "correct": 0,
+              "failures": 0,
+              "empty": 85,
+              "exact_match": 0.0,
+              "outputs": 631,
+              "localized": 441,
+              "recall": 0.0,
+              "precision": 0.0,
+              "scene_correct": 0,
+              "scene_all_correct": 0.0
+            },
+            "crpd": {
+              "scenes": 3158,
+              "targets": 4025,
+              "correct": 1507,
+              "failures": 0,
+              "empty": 468,
+              "exact_match": 0.37440993788819876,
+              "outputs": 4068,
+              "localized": 3224,
+              "recall": 0.37440993788819876,
+              "precision": 0.37045231071779744,
+              "scene_correct": 874,
+              "scene_all_correct": 0.27675744141861935
+            }
+          }
+        },
+        "policy": {
+          "cohort": "Complete frozen final-v8 TEST: 39128 scenes, 39694 targets; no sampling, exclusions or VAL inference",
+          "text": "Strict Unicode exact equality; no normalization, province/format priors, GT correction or TEST tuning",
+          "matching": "Text-blind maximum-cardinality polygon IoU >=0.5; all model-returned plate outputs count toward Precision, including empty text",
+          "exact_match": "Correct localized full plate numbers / all GT plates; identical denominator to e2e Recall",
+          "scene_all_correct": "Every GT plate localized and strictly correct, no extra predictions, no inference failure; empty negative scene correct only with zero outputs",
+          "failures": "Empty outputs, missing detections and per-image/per-crop failures count incorrect; CER uses empty text for failed OCR",
+          "color_precision": "Localized outputs assigned GT color without looking at text; unmatched outputs belong to unknown, also included in overall/source Precision. Color scene accuracy uses complete scenes containing that GT color",
+          "zero_support": "All requested groups retained; null metrics when denominator is zero",
+          "model_defaults": "Official preprocessing, model vocabulary, thresholds and supplied classifiers. Fixed-size official baseline resizing is explicitly retained"
+        },
+        "cohort_sha256": "9e4ca024425223b1fd77be8e1fc5aa5f4f7aa8c2316f37ecc70093a51c72fd26"
+      }
+    },
+    "nvidia": {
+      "source_summary_sha256": "cd11803dd6024ea99515b244d5b89f8a7bbe073cf59676c701f29698dda5f7bd",
+      "summary": {
+        "model": "nvidia",
+        "type": "ocr",
+        "state": "completed",
+        "split": "test",
+        "expected_scenes": 39128,
+        "processed_scenes": 39128,
+        "spec": {
+          "type": "ocr",
+          "official": "https://catalog.ngc.nvidia.com/orgs/nvidia/tao/models/lprnet",
+          "version": "deployable_onnx_v1.1/ch_lprnet_baseline18_deployable.onnx; official Chinese model and dict_ch.txt"
+        },
+        "metrics": {
+          "overall": {
+            "scenes": 39128,
+            "targets": 39694,
+            "correct": 33612,
+            "failures": 0,
+            "empty": 0,
+            "exact_match": 0.8467778505567592,
+            "characters": 279031,
+            "edits": 10158,
+            "cer": 0.03640455719973766
+          },
+          "by_color": {
+            "blue": {
+              "scenes": 0,
+              "targets": 37910,
+              "correct": 32579,
+              "failures": 0,
+              "empty": 0,
+              "exact_match": 0.8593774729622791,
+              "characters": 265370,
+              "edits": 9079,
+              "cer": 0.03421260881034028
+            },
+            "green": {
+              "scenes": 0,
+              "targets": 1173,
+              "correct": 577,
+              "failures": 0,
+              "empty": 0,
+              "exact_match": 0.4919011082693947,
+              "characters": 9384,
+              "edits": 902,
+              "cer": 0.09612105711849957
+            },
+            "yellow": {
+              "scenes": 0,
+              "targets": 611,
+              "correct": 456,
+              "failures": 0,
+              "empty": 0,
+              "exact_match": 0.7463175122749591,
+              "characters": 4277,
+              "edits": 177,
+              "cer": 0.04138414776712649
+            },
+            "white": {
+              "scenes": 0,
+              "targets": 0,
+              "correct": 0,
+              "failures": 0,
+              "empty": 0,
+              "exact_match": null,
+              "characters": 0,
+              "edits": 0,
+              "cer": null
+            },
+            "unknown": {
+              "scenes": 0,
+              "targets": 0,
+              "correct": 0,
+              "failures": 0,
+              "empty": 0,
+              "exact_match": null,
+              "characters": 0,
+              "edits": 0,
+              "cer": null
+            }
+          },
+          "by_source": {
+            "ccpd": {
+              "scenes": 34797,
+              "targets": 34496,
+              "correct": 30160,
+              "failures": 0,
+              "empty": 0,
+              "exact_match": 0.87430426716141,
+              "characters": 241472,
+              "edits": 7905,
+              "cer": 0.03273671481579645
+            },
+            "ccpd-green": {
+              "scenes": 1173,
+              "targets": 1173,
+              "correct": 577,
+              "failures": 0,
+              "empty": 0,
+              "exact_match": 0.4919011082693947,
+              "characters": 9384,
+              "edits": 902,
+              "cer": 0.09612105711849957
+            },
+            "crpd": {
+              "scenes": 3158,
+              "targets": 4025,
+              "correct": 2875,
+              "failures": 0,
+              "empty": 0,
+              "exact_match": 0.7142857142857143,
+              "characters": 28175,
+              "edits": 1351,
+              "cer": 0.04795031055900621
+            }
+          }
+        },
+        "policy": {
+          "cohort": "Complete frozen final-v8 TEST: 39128 scenes, 39694 targets; no sampling, exclusions or VAL inference",
+          "text": "Strict Unicode exact equality; no normalization, province/format priors, GT correction or TEST tuning",
+          "matching": "Text-blind maximum-cardinality polygon IoU >=0.5; all model-returned plate outputs count toward Precision, including empty text",
+          "exact_match": "Correct localized full plate numbers / all GT plates; identical denominator to e2e Recall",
+          "scene_all_correct": "Every GT plate localized and strictly correct, no extra predictions, no inference failure; empty negative scene correct only with zero outputs",
+          "failures": "Empty outputs, missing detections and per-image/per-crop failures count incorrect; CER uses empty text for failed OCR",
+          "color_precision": "Localized outputs assigned GT color without looking at text; unmatched outputs belong to unknown, also included in overall/source Precision. Color scene accuracy uses complete scenes containing that GT color",
+          "zero_support": "All requested groups retained; null metrics when denominator is zero",
+          "model_defaults": "Official preprocessing, model vocabulary, thresholds and supplied classifiers. Fixed-size official baseline resizing is explicitly retained"
+        },
+        "cohort_sha256": "9e4ca024425223b1fd77be8e1fc5aa5f4f7aa8c2316f37ecc70093a51c72fd26"
+      }
+    }
+  },
+  "note": "Saved full TEST aggregates; strict Unicode; NVIDIA is GT-crop OCR only."
+}

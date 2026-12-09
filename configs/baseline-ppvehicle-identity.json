@@ -1,0 +1,94 @@
+{
+  "models.json": {
+    "ch_PP-OCRv3_det_infer": {
+      "url": "https://bj.bcebos.com/v1/paddledet/models/pipeline/ch_PP-OCRv3_det_infer.tar.gz",
+      "archive_sha256": "acc7eb42b299cdb4eed2999f4de99c89555767b321c272a9878f688d24503fd9",
+      "files": {
+        "inference.pdiparams.info": "2fe414d9eadf914bf44e3f9ba212988a6f26f364e4f87c6d0af57438ffffc0c4",
+        "inference.pdiparams": "7733c71369dde7280a344b566c03e2f869bddc5e2c671c8d6ab509b304c4bb8a",
+        "inference.pdmodel": "1a7fcc19f6a3b1fd7cae76ba9d24e8cbb07072b9e9ac5b73339599352391b783"
+      }
+    },
+    "ch_PP-OCRv3_rec_infer": {
+      "url": "https://bj.bcebos.com/v1/paddledet/models/pipeline/ch_PP-OCRv3_rec_infer.tar.gz",
+      "archive_sha256": "bb459e79debf7b2c1ba40ccff6d20741fab6e762688073c6edad1a67bbdc139a",
+      "files": {
+        "inference.pdiparams.info": "cf79f0b9689b4d6b8094d8bfe2481dc4b4d1699adb622568384695b5f56dc600",
+        "inference.pdiparams": "4d9d59edcd1d21dcfaea59832f2d97c3a4497820a2784009f58e54cc5821c00a",
+        "inference.pdmodel": "0b4bc4bd815274526beda3f13e87eb5606139fd656332ef07dc246c70035e38e"
+      }
+    }
+  },
+  "vehicle-model.json": {
+    "url": "https://bj.bcebos.com/v1/paddledet/models/pipeline/mot_ppyoloe_l_36e_ppvehicle.zip",
+    "archive_sha256": "89253e5a46061d726949983b1b5db4aa10a7e0117c9629a949b6ed57d0eb17d7",
+    "files": {
+      "model.pdiparams.info": "e54801972c8c56e7c9daff1a5c62b0b795c6d9677fbe659e6f12f65c59d63523",
+      "infer_cfg.yml": "9f4d186fe5a5cb656daa781c3637e115c649cda5bce3cc2895d30cae1d973062",
+      "model.pdiparams": "7ad28aeb938f5a69920915ef0ada4ed62d77aebdd5fe0810ff0330b81934ba4e",
+      "model.pdmodel": "a76de2382f52a9e9618c05f70c915344e3138a2bab2a324763d93adcf92870ba"
+    }
+  },
+  "source/sources.json": [
+    {
+      "path": "deploy/pipeline/ppvehicle/vehicle_plate.py",
+      "url": "https://raw.githubusercontent.com/PaddlePaddle/PaddleDetection/release/2.8.1/deploy/pipeline/ppvehicle/vehicle_plate.py",
+      "sha256": "03c1508af3306175774dedd897dfd3ab6eefc2f9000abd0d6fe4d08ab65f1f8a"
+    },
+    {
+      "path": "deploy/pipeline/ppvehicle/vehicle_plateutils.py",
+      "url": "https://raw.githubusercontent.com/PaddlePaddle/PaddleDetection/release/2.8.1/deploy/pipeline/ppvehicle/vehicle_plateutils.py",
+      "sha256": "8d863f2d56f082ff89706721af3828c935c886ec3a56e08ee7ef3d19ec24d7e0"
+    },
+    {
+      "path": "deploy/pipeline/ppvehicle/vehicleplate_postprocess.py",
+      "url": "https://raw.githubusercontent.com/PaddlePaddle/PaddleDetection/release/2.8.1/deploy/pipeline/ppvehicle/vehicleplate_postprocess.py",
+      "sha256": "e3da6614c671444b7009483ee85b15834192a35f490f5af935b5b9b9148e577e"
+    },
+    {
+      "path": "deploy/pipeline/ppvehicle/rec_word_dict.txt",
+      "url": "https://raw.githubusercontent.com/PaddlePaddle/PaddleDetection/release/2.8.1/deploy/pipeline/ppvehicle/rec_word_dict.txt",
+      "sha256": "28b2362ad4ab2dc38769aa72feb535e3a9ddb3fd2a7585a05920e6393b1dc7f7"
+    },
+    {
+      "path": "deploy/python/preprocess.py",
+      "url": "https://raw.githubusercontent.com/PaddlePaddle/PaddleDetection/release/2.8.1/deploy/python/preprocess.py",
+      "sha256": "5bf3c389dce88968740c792f9f5ccba77ee120f1463582204dad3a1fd8bd25c8"
+    },
+    {
+      "path": "deploy/pipeline/config/infer_cfg_ppvehicle.yml",
+      "url": "https://raw.githubusercontent.com/PaddlePaddle/PaddleDetection/release/2.8.1/deploy/pipeline/config/infer_cfg_ppvehicle.yml",
+      "sha256": "fab558b276e737b2de3403413ae58b44c56621b5172675efefe393c6bb952f1b"
+    },
+    {
+      "path": "deploy/pipeline/docs/tutorials/ppvehicle_plate_en.md",
+      "url": "https://raw.githubusercontent.com/PaddlePaddle/PaddleDetection/release/2.8.1/deploy/pipeline/docs/tutorials/ppvehicle_plate_en.md",
+      "sha256": "baaf345e8a8650c000c3d546e7b2735e965e3f5a87aa6bdbc95808b4e9bd9515"
+    },
+    {
+      "path": "LICENSE",
+      "url": "https://raw.githubusercontent.com/PaddlePaddle/PaddleDetection/release/2.8.1/LICENSE",
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+    },
+    {
+      "path": "deploy/python/keypoint_preprocess.py",
+      "url": "https://raw.githubusercontent.com/PaddlePaddle/PaddleDetection/release/2.8.1/deploy/python/keypoint_preprocess.py",
+      "sha256": "0bb7c833ca65105267adc2f083e1fe95ab645daa830358aff46cbb9f8948155c"
+    },
+    {
+      "path": "deploy/python/infer.py",
+      "url": "https://raw.githubusercontent.com/PaddlePaddle/PaddleDetection/release/2.8.1/deploy/python/infer.py",
+      "sha256": "8c32c86a92e025d3d51f17b46d7de2b5095f29038553da6797bc6dd9ee92b0d4"
+    },
+    {
+      "path": "deploy/pipeline/pipe_utils.py",
+      "url": "https://raw.githubusercontent.com/PaddlePaddle/PaddleDetection/release/2.8.1/deploy/pipeline/pipe_utils.py",
+      "sha256": "ff86d1e9697cb28bdeaa575b16280b5bdfd89c6ac9ce69bf1ded75693aa0fd45"
+    },
+    {
+      "path": "deploy/pipeline/pipeline.py",
+      "url": "https://raw.githubusercontent.com/PaddlePaddle/PaddleDetection/release/2.8.1/deploy/pipeline/pipeline.py",
+      "sha256": "3fb01e846de879a4461ec0d2d9bc5d6c3bb07205f70455643e5eddfcf5e8dac6"
+    }
+  ]
+}

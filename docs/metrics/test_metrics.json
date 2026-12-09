@@ -1,0 +1,359 @@
+{
+  "state": "completed",
+  "schema": "current-inference-test-1",
+  "version": "inference-20261117-boundary-v1",
+  "split": "test",
+  "diagnostic": false,
+  "scenes": 39128,
+  "localization": {
+    "targets": 39694,
+    "detections": 40877,
+    "localized": 39643,
+    "precision": 0.9698118746483353,
+    "recall": 0.9987151710585983,
+    "ap": {
+      "bbox": {
+        "ap50": 0.9979127939873078,
+        "ap50_95": 0.907114385105768,
+        "ap_by_iou": {
+          "0.5": 0.9979127939873078,
+          "0.55": 0.9976506966513281,
+          "0.6": 0.9967749940609759,
+          "0.65": 0.9953595846813806,
+          "0.7": 0.9926166657971355,
+          "0.75": 0.9867614954289918,
+          "0.8": 0.9714897856463338,
+          "0.85": 0.930839026020242,
+          "0.9": 0.8238055587214411,
+          "0.95": 0.3779332500625434
+        }
+      },
+      "quad": {
+        "ap50": 0.9979010390773188,
+        "ap50_95": 0.8187194232468344,
+        "ap_by_iou": {
+          "0.5": 0.9979010390773188,
+          "0.55": 0.9973547485353735,
+          "0.6": 0.9969099850551104,
+          "0.65": 0.9949109124664208,
+          "0.7": 0.9907908335317841,
+          "0.75": 0.9813785062223255,
+          "0.8": 0.9570988197989774,
+          "0.85": 0.862167761762602,
+          "0.9": 0.3975770336743872,
+          "0.95": 0.01110459234404594
+        }
+      }
+    },
+    "corner_nme_matched": 0.024307951911998932,
+    "corner_nme_matched_plates": 39643,
+    "four_corner_accuracy": {
+      "0.05": 0.8858013805612939,
+      "0.1": 0.9891419358089384
+    },
+    "four_corner_correct": {
+      "0.05": 35161,
+      "0.1": 39263
+    },
+    "pck_all_targets": {
+      "0.05": 0.9538028417393057,
+      "0.1": 0.9950748223912934
+    },
+    "corner_correct": {
+      "0.05": 151441,
+      "0.1": 157994
+    },
+    "definition": "Ranked all-points AP, IoU .50:.05:.95, not official COCO 101-point AP. Operating quad P/R: text-blind IoU>=.5. All-four@5% and PCK include misses; NME uses localized targets. Canonical TL/TR/BR/BL; GT bbox diagonal with +1.",
+    "detection_scores": "Native YOLO score (floor .001)"
+  },
+  "text": {
+    "scenes": 39128,
+    "targets": 39694,
+    "outputs": 40877,
+    "errors": 0,
+    "unmatched_output_characters": 8327,
+    "correct": 36279,
+    "edits": 4903,
+    "characters": 279031,
+    "scene_correct": 34982,
+    "gt_targets": 39694,
+    "gt_correct": 36362,
+    "gt_edits": 4704,
+    "gt_characters": 279031,
+    "gt_errors": 0,
+    "e2e_exact_recall": 0.913966846374767,
+    "e2e_exact_precision": 0.8875162071580596,
+    "e2e_reference_cer": 0.017571524310918858,
+    "e2e_cer_with_unmatched_outputs": 0.04741408660686447,
+    "scene_all_correct": 0.8940400736045798,
+    "gt_exact": 0.9160578424950874,
+    "gt_cer": 0.016858341904662923
+  },
+  "color": {
+    "classes": [
+      "blue",
+      "green",
+      "yellow"
+    ],
+    "prediction_columns": [
+      "blue",
+      "green",
+      "yellow",
+      "unknown"
+    ],
+    "gt_targets": 39694,
+    "gt_correct": 39095,
+    "gt_accuracy": 0.984909558119615,
+    "gt_confusion_matrix": [
+      [
+        37349,
+        157,
+        404,
+        0
+      ],
+      [
+        3,
+        1164,
+        6,
+        0
+      ],
+      [
+        25,
+        4,
+        582,
+        0
+      ]
+    ],
+    "gt_class_recall": [
+      0.9852017937219731,
+      0.9923273657289002,
+      0.9525368248772504
+    ],
+    "gt_balanced_accuracy": 0.9766886614427079,
+    "e2e_targets": 39694,
+    "e2e_correct": 39034,
+    "e2e_color_recall": 0.9833728019348013,
+    "selected_detections": 40877,
+    "e2e_color_precision": 0.9549135210509577,
+    "policy": "GT color labels only; text-blind polygon matching; misses/crop or Color failures count incorrect; OCR correctness never gates color scores"
+  },
+  "groups": {
+    "multi_plate": {
+      "scenes": 699,
+      "targets": 1566,
+      "outputs": 1829,
+      "errors": 0,
+      "unmatched_output_characters": 1943,
+      "correct": 1330,
+      "edits": 413,
+      "characters": 10962,
+      "scene_correct": 362,
+      "gt_targets": 1566,
+      "gt_correct": 1400,
+      "gt_edits": 245,
+      "gt_characters": 10962,
+      "gt_errors": 0,
+      "e2e_exact_recall": 0.8492975734355045,
+      "e2e_exact_precision": 0.7271733187534172,
+      "e2e_reference_cer": 0.037675606641123884,
+      "e2e_cer_with_unmatched_outputs": 0.21492428388980114,
+      "scene_all_correct": 0.5178826895565093,
+      "gt_exact": 0.8939974457215837,
+      "gt_cer": 0.02234993614303959
+    },
+    "source:ccpd": {
+      "scenes": 34797,
+      "targets": 34496,
+      "outputs": 34612,
+      "errors": 0,
+      "unmatched_output_characters": 911,
+      "correct": 31666,
+      "edits": 3985,
+      "characters": 241472,
+      "scene_correct": 31872,
+      "gt_targets": 34496,
+      "gt_correct": 31615,
+      "gt_edits": 4037,
+      "gt_characters": 241472,
+      "gt_errors": 0,
+      "e2e_exact_recall": 0.9179615027829313,
+      "e2e_exact_precision": 0.9148850109788512,
+      "e2e_reference_cer": 0.016502948582030216,
+      "e2e_cer_with_unmatched_outputs": 0.020275642724622317,
+      "scene_all_correct": 0.9159410293990862,
+      "gt_exact": 0.9164830705009277,
+      "gt_cer": 0.016718294460641398
+    },
+    "source:ccpd-green": {
+      "scenes": 1173,
+      "targets": 1173,
+      "outputs": 1176,
+      "errors": 0,
+      "unmatched_output_characters": 22,
+      "correct": 1061,
+      "edits": 208,
+      "characters": 9384,
+      "scene_correct": 1060,
+      "gt_targets": 1173,
+      "gt_correct": 1070,
+      "gt_edits": 195,
+      "gt_characters": 9384,
+      "gt_errors": 0,
+      "e2e_exact_recall": 0.9045183290707587,
+      "e2e_exact_precision": 0.9022108843537415,
+      "e2e_reference_cer": 0.02216538789428815,
+      "e2e_cer_with_unmatched_outputs": 0.024509803921568627,
+      "scene_all_correct": 0.9036658141517476,
+      "gt_exact": 0.9121909633418585,
+      "gt_cer": 0.02078005115089514
+    },
+    "source:crpd": {
+      "scenes": 3158,
+      "targets": 4025,
+      "outputs": 5089,
+      "errors": 0,
+      "unmatched_output_characters": 7394,
+      "correct": 3552,
+      "edits": 710,
+      "characters": 28175,
+      "scene_correct": 2050,
+      "gt_targets": 4025,
+      "gt_correct": 3677,
+      "gt_edits": 472,
+      "gt_characters": 28175,
+      "gt_errors": 0,
+      "e2e_exact_recall": 0.8824844720496895,
+      "e2e_exact_precision": 0.6979760267243074,
+      "e2e_reference_cer": 0.025199645075421474,
+      "e2e_cer_with_unmatched_outputs": 0.28763087843833185,
+      "scene_all_correct": 0.64914502849905,
+      "gt_exact": 0.9135403726708075,
+      "gt_cer": 0.016752440106477372
+    }
+  },
+  "records_sha256": "2fffefea4e262d1807d4d2431d3159916080ff028947198ce53fc70c625d4fcd",
+  "protocol_sha256": "740107438e32f1073e9d312af54e29d192f8bc00854df81934eaeec074f13d76",
+  "current_source_sha256": {
+    "configs/assets.json": "f414b2debded13f32d6edd253bd6b6019b43b139f61c12220d2942f6e1b5f474",
+    "configs/detector-input-policy.json": "ef1c68004ec5c9f92572d28644dcb4df7f73b665cc6270e3c7cbc6399f14f2f6",
+    "configs/ocr-input-policy.json": "763792cd74193ec741a33cc3a60ca2f8039277877bef54a5dc69abe4722fb0f0",
+    "src/detection/cpu_execution.py": "1c2d42a9e692e6f5b20112fee2040bcd1ff80a06bed65027db54990bdfa3d37f",
+    "src/detection/execution.py": "e7fbe5bdbdff69448e6fe9a96a04846802843ecd4253fa205019edfad36b0c4e",
+    "src/detection/geometry.py": "40aa1263d6065a419443e519d54543b10a81a39e220c4cba4d35ba071f06133d",
+    "src/detection/precision.py": "672808711657dc07bd2533e3404065e0ab8ad4585c7eacd20dbd2cdcd752bc53",
+    "src/detection/predictions.py": "de00171efd1f69d1fdeca16cfc664900f3cd888d401312ff0a00fae7597423be",
+    "src/detection/resolution.py": "be90ff5d8de928564a5092144690e373f4e93ee873fb8f435d9bee1dfa4c66bc",
+    "src/detection/tiling.py": "e017ff61d9ec9fa4255db996eae0ded8eec888c3f0c48d848849a40f267ae9cd",
+    "src/detection/yolo11.py": "0e61b28fb7aec9a548b44bc8c9c8e495b11c166201b3adde000ec45f567d1f5b",
+    "src/evaluation/color.py": "4574565beb1fbc382f05166375666efb0b0afab1b9729c94314e34c29220bfd3",
+    "src/evaluation/color_metrics.py": "71e48e55ebd0aaf760d4553a469ed5b476dd1500db400e1eeb9bf6c548e5048a",
+    "src/evaluation/io.py": "75c09dddd2ce7655a40228e63f89ad28cb567a857a363522cdf6fc48b253c12e",
+    "src/evaluation/localization.py": "4bb78625fbc440314bc7195a7c3f90fb1733f04486eec70fbad81c431793ef22",
+    "src/evaluation/matching.py": "96fe7d2fb82a97458e8401accbd36a8a112e6af8b1eaca61d37d75eec21e4085",
+    "src/evaluation/metrics.py": "1d983e77079f5e28ac6b1d66f1f0eb834336ec9bb4961c3106734244e9dacf68",
+    "src/evaluation/records.py": "2fe04213c1a030493bec1038b2f8ae78e9751a3a0f3cb95bf1334dd1338a5b6f",
+    "src/evaluation/runner.py": "e9abc38e12560b3d819aa98c5c890828e1cda7be2c6ba269dde50d986c75df20",
+    "src/evaluation/scene.py": "76747436959f3c773ce1b1af797a3fe8d80e186ec18954960b3842cfcc19346b",
+    "src/inference.py": "a7b73c5d75881d5b1765db2a518a2254caf4d854eb50d76d859e20273c7d5e6c",
+    "src/paths.py": "f1dbf1e84cb8001149d4555b4a66da118cfacf458e401d2a3b31b8ad07b1eb9a",
+    "src/pipeline/runtime.py": "9ed9271059013e507d1c5b9485e0c24beb323d59b6ff4dc4c3c700b2bf88f743",
+    "src/predict.py": "f1224bcfd5ba1e637488209c47688040c0c3e59b06e2b9b6bed093072c38b178",
+    "src/preprocessing/native_geometry.py": "78185ae7e5922b660cb3c98b5ce667f8b63692c53f031f6b2370142de51b5890",
+    "src/preprocessing/ocr_scale.py": "4c0134e3ab5f4b3ff60e445ad22b3c7e302ab3e7b835c5fbc9b9d1d95876fc9d",
+    "src/preprocessing/plate_rectification.py": "b039415fbb1005b7f75d6a7bebb776947ba6755c7bec628f2ec3f515c8af8c26",
+    "src/preprocessing/predicted_crop.py": "b3f627e6610f2a3904f158657419b91b68ba93a062b21d06f71bceae6f1dc7b6",
+    "src/recognition/color/__init__.py": "be39989d473c5755527f447975fda42ec4d4dba4488ce61f7f175e6617d1b3c3",
+    "src/recognition/color/inputs.py": "adc5295d4a50238af6737772bef0e347c33119966dd4368480bdd66f54ac8430",
+    "src/recognition/color/model.py": "18c17a17a4c22751b2775198370b7a2dae4b2b0d8afedfd3cd508484ac81ea72",
+    "src/recognition/color/prediction.py": "6a93bda112509030fc0b6da2423770c571c451ee178e5b3f092d53286fe9fda3",
+    "src/recognition/color/runtime.py": "e4254261d528a524a621cd1905c040074d3a077edf3353085caec393cba6e072",
+    "src/recognition/sequence/__init__.py": "ee8015525b27d58dd5abd281a9b6376c077fbbb7b88060a3adf75c65c63bb962",
+    "src/recognition/sequence/inputs.py": "df60d89850b7d193e7d9efa0958b87d5cfad380631b8ead88d5650cc348addba",
+    "src/recognition/sequence/model.py": "5834fdfdf437a729180eab7ba7cddf0709beeccaf009205e4491feeaa1c7c444",
+    "src/recognition/sequence/native.py": "da73af739aba20718dc50d0709f5ba98f232789749cdcd4f1ea5e827e7fc9c7d"
+  },
+  "detector_input_policy": {
+    "schema": "detector-input-policy-1",
+    "name": "long-edge960-overlap-tiles960-test-inference-v2",
+    "tile_phases": [
+      "test",
+      "inference"
+    ],
+    "tile_size": 960,
+    "overlap": 256,
+    "whole_scene_long_edge": 960,
+    "whole_scene_fallback": true,
+    "merge_iou": 0.5,
+    "max_detections": 3000,
+    "phase": "test",
+    "config_sha256": "ef1c68004ec5c9f92572d28644dcb4df7f73b665cc6270e3c7cbc6399f14f2f6"
+  },
+  "prediction_crop_policy": {
+    "name": "predicted-quad-border-replicate-v1",
+    "corners": "preserve original predictions; no clamping",
+    "border_mode": "BORDER_REPLICATE",
+    "validity": "nearest-neighbor source-pixel-center mask; not character completeness",
+    "max_outside_crop_pixels_per_source_pixel": 4,
+    "max_outside_crop_edge_per_source_diagonal": 2,
+    "ground_truth": "strict in-image source corners; unchanged"
+  },
+  "ocr_input_policy": {
+    "name": "train-native-infer-height-p10-p90-v1",
+    "phase": "test",
+    "rescale": true,
+    "lower_height": 43,
+    "upper_height": 113,
+    "upsample_interpolation": "INTER_CUBIC",
+    "downsample_interpolation": "INTER_AREA",
+    "config_sha256": "763792cd74193ec741a33cc3a60ca2f8039277877bef54a5dc69abe4722fb0f0",
+    "basis": {
+      "population": "317555 real TRAIN candidate GT crops; not per-epoch sampled exposure",
+      "height_percentiles": {
+        "p10": 43,
+        "p90": 113
+      },
+      "training_records_sha256": "30c9d0fbe7aa8c458b22c5f5a5ac5b60a1a15738d2c4ab36d7c354b52c292512",
+      "split_manifest_sha256": "15ef4965ffb6b59471fd49dea32049c75bcf7bf422c48aa9df1396c4b3eb868e"
+    }
+  },
+  "color_input_policy": {
+    "name": "train-native-infer-height-p10-p90-v1",
+    "phase": "test",
+    "rescale": true,
+    "lower_height": 43,
+    "upper_height": 113,
+    "upsample_interpolation": "INTER_CUBIC",
+    "downsample_interpolation": "INTER_AREA",
+    "config_sha256": "763792cd74193ec741a33cc3a60ca2f8039277877bef54a5dc69abe4722fb0f0",
+    "basis": {
+      "population": "317555 real TRAIN candidate GT crops; not per-epoch sampled exposure",
+      "height_percentiles": {
+        "p10": 43,
+        "p90": 113
+      },
+      "training_records_sha256": "30c9d0fbe7aa8c458b22c5f5a5ac5b60a1a15738d2c4ab36d7c354b52c292512",
+      "split_manifest_sha256": "15ef4965ffb6b59471fd49dea32049c75bcf7bf422c48aa9df1396c4b3eb868e"
+    }
+  },
+  "refresh": {
+    "changed_scenes": 138,
+    "recomputed_detections": 138,
+    "unchanged_scenes": 38990,
+    "new_detector_forwards": 0
+  },
+  "execution": {
+    "detector": "reused unchanged GPU BF16/unfused predictions",
+    "unchanged_ocr_color": "reused FP32 results",
+    "boundary_ocr_color": {
+      "device": "cpu",
+      "precision": "fp32",
+      "threads": 4
+    }
+  },
+  "note": "Current inference semantics evaluated over full frozen TEST using authenticated unchanged results plus actual boundary OCR/Color refresh. Not a full fresh forward pass or an end-to-end speed benchmark.",
+  "run": "runs/CURRENT-TEST-20261117-boundary-v1",
+  "source_summary_sha256": "d97a4a4e85e97c09a47d50c7b610d1377bdf6c5a9bce1494b254b08439f6005c",
+  "evaluation_source_manifest_sha256": "1de2e76cc0c27ed9ae56f3aa8834d088143176b5b67092c539301db87bce4091",
+  "measured_input_policy_sha256": "4428f90db3ae097940fc7ad0374aa643fc97c198e411c421f01a8ea824c79f42",
+  "test_execution_scope": "Default detector path; optional CPU execution is not covered by a full CPU TEST."
+}

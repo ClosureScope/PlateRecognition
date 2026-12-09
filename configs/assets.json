@@ -1,0 +1,35 @@
+{
+  "yolo": {
+    "path": "models/weights/yolo.pt",
+    "sha256": "3bdd4a80cab5cc8480b9c9c15556d6de3948e9efc9007202d4c99c0a964f786f",
+    "selected_epoch": 20,
+    "original_source_path": "runs/COMPARISON-FINAL-TEST-20261114/weights/yolo-epoch20.pt",
+    "source_checkpoint_sha256": "f7e822fe9cf3182d3e263c9842b163484f7f820b9ed2c72d991fdd558bfa923d",
+    "format": "plate-inference-result-1",
+    "resumable": false
+  },
+  "svtr": {
+    "path": "models/weights/svtr.pt",
+    "sha256": "937d57bf2f06f7a221b6a93635cd8517869872e7cc394f4091e76b4766807d9c",
+    "selected_epoch": 79,
+    "original_source_path": "runs/COMPARISON-FINAL-TEST-20261114/weights/ocr-svtr.pt",
+    "source_checkpoint_sha256": "2adb89b7a03e244cdb849e3b78bfcf1c7d267419d79be081bf5ec99ed6c053f2",
+    "format": "plate-inference-result-1",
+    "resumable": false
+  },
+  "generic": {
+    "path": "models/weights/generic/yolo11s-pose.pt",
+    "sha256": "1060bda4a27012060eca246f9b2adeea22eabb045a1e58f8d229be29b7ebc2ba",
+    "source_url": "https://github.com/ultralytics/assets/releases/download/v8.3.0/yolo11s-pose.pt",
+    "license": "Ultralytics AGPL-3.0; https://www.ultralytics.com/license"
+  },
+  "color": {
+    "path": "models/weights/color.pt",
+    "sha256": "9aaac50193384817dc496d08688df5b093d6bde0a39ae7c02c1769e9c412837b",
+    "selected_epoch": 73,
+    "original_source_path": "runs/COMPARISON-FINAL-TEST-20261114/weights/color.pt",
+    "source_checkpoint_sha256": "a501a79595be0719b06ec0f0861335866462723e9b2c56a544d1e2989bbb4db1",
+    "format": "plate-inference-result-1",
+    "resumable": false
+  }
+}

@@ -1,0 +1,8 @@
+[project]
+name = "official-plate-baselines"
+version = "0.1.0"
+requires-python = ">=3.12,<3.13"
+dependencies = ["hyperlpr3==0.1.3", "onnxruntime==1.31.1", "opencv-python-headless==4.14.0.94", "numpy==2.5.4", "Pillow==12.3.0"]
+[tool.uv]
+package = false
+exclude-dependencies = ["opencv-python", "fastapi", "uvicorn", "python-multipart", "loguru"]

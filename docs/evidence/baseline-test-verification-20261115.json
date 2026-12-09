@@ -1,0 +1,46 @@
+{
+  "hyperlpr3": {
+    "state": "completed",
+    "scenes": 39128,
+    "targets": 39694,
+    "failures": 0,
+    "unique_membership_complete": true,
+    "predictions_rescored_identically": true,
+    "source_snapshot_hashes_verified": true,
+    "predictions_sha256": "7be1d78433b54a12f6a57d4f72a3eb27688392c483eab8e80d174e9b46438c1f",
+    "summary_sha256": "63f47d00cf631721596e3f098863fa8ab2d8c652ecfa5788f6415b730f6f326b"
+  },
+  "ppvehicle": {
+    "state": "completed",
+    "scenes": 39128,
+    "targets": 39694,
+    "failures": 0,
+    "unique_membership_complete": true,
+    "predictions_rescored_identically": true,
+    "source_snapshot_hashes_verified": true,
+    "predictions_sha256": "eb395acb29d2e0ae743c0342b9c063840fab5663b16690809c8dc29860b2bd09",
+    "summary_sha256": "6bbf0f1abcff75687d009c61e55c2b7d38d23aebb1ee7d8b8ef3779544a3cc54"
+  },
+  "easypr": {
+    "state": "completed",
+    "scenes": 39128,
+    "targets": 39694,
+    "failures": 0,
+    "unique_membership_complete": true,
+    "predictions_rescored_identically": true,
+    "source_snapshot_hashes_verified": true,
+    "predictions_sha256": "d8add47f900594352a8eee5bd20ba141a5e4d0c6849110c8be4b894befc33c63",
+    "summary_sha256": "f13f6cf8609acb4c756708377f27fe7db506c6b1c74e1171d4f2d8db87090b59"
+  },
+  "nvidia": {
+    "state": "completed",
+    "scenes": 39128,
+    "targets": 39694,
+    "failures": 0,
+    "unique_membership_complete": true,
+    "predictions_rescored_identically": true,
+    "source_snapshot_hashes_verified": true,
+    "predictions_sha256": "65925e6c079b30b754be374995386b6145487376344ccdd35d3b3c7f56d39e36",
+    "summary_sha256": "cd11803dd6024ea99515b244d5b89f8a7bbe073cf59676c701f29698dda5f7bd"
+  }
+}

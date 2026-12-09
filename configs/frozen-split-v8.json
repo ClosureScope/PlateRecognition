@@ -1,0 +1,53 @@
+{
+  "schema": "frozen-split-v8-contract-1",
+  "policy": "raw-single-row-quality-neardup-rules-v8",
+  "reference": "docs/raw-data-reference-v8.json",
+  "reference_sha256": "64e5fb0f66c05a23bbf400baae3a9e4cd9e1c9a62309f83eb8d95108db2a553f",
+  "python": "3.12",
+  "seed": 2607,
+  "lock_sha256": {
+    "uv.lock": "34d6f0a7be177a0d90e174b0ff36e78f6da84db49527de6d5e6f220c8b94de30",
+    "environments/cuda128/uv.lock": "7118f2b1f1dd6e864a98b6c5c2805dde10dbe04a007e0002e2cc6da525e44b8f"
+  },
+  "cpu_image_requirements": [
+    "numpy==2.5.4",
+    "opencv-python-headless==4.14.0.94",
+    "pillow==12.3.0"
+  ],
+  "core_implementation": "unchanged from the accepted local v8 reference; both local and Modal call scripts/data/frozen_split.py",
+  "training": false,
+  "remote_archives": {
+    "ccpd": {
+      "filename": "CCPD2019.tar.xz",
+      "receipt": "ccpd2019.json",
+      "sha256": "e4fd23c9f289c9e5404d9b25da6b2453714150c71b8804c7e96b9d94debcb44e",
+      "bytes": 13164924944,
+      "files": 355024,
+      "format": "tar",
+      "member_root": "CCPD2019"
+    },
+    "ccpd-green": {
+      "filename": "CCPD2020.zip",
+      "receipt": "ccpd2020.json",
+      "sha256": "7ce77266d2fa216e1903df47be800b25fa1f408b985920dbb5e15bc6cfd72271",
+      "bytes": 907711344,
+      "files": 11776,
+      "format": "zip",
+      "member_root": "CCPD2020/ccpd_green"
+    },
+    "crpd": {
+      "filename": "CRPD.zip",
+      "receipt": "crpd.json",
+      "sha256": "e8dd7d06455eff4a49a19088bd64fd05e05848ce6dd4a5a09c846816e69a40fc",
+      "bytes": 19318663598,
+      "files": 67514,
+      "format": "zip",
+      "member_root": "."
+    }
+  },
+  "support_implementation_sha256": {
+    "scripts/data/frozen_split.py": "f437db1089c20e3265966e5f7551ca99f45baff256c307177be0b900a73e2138",
+    "scripts/cloud/frozen_split_tasks.py": "8755a7fe53848c6e6a61cd4707e1d2c1c8376e9915344ae3ad13f01b0b9daba4",
+    "scripts/cloud/raw_ingest.py": "e6c22104b7ef834a201f64103443815608c900c95bab025a05f5f7d655b19e9c"
+  }
+}

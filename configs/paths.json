@@ -1,0 +1,8 @@
+{
+  "datasets": {
+    "ccpd": "/path/to/CCPD2019",
+    "ccpd-green": "/path/to/ccpd_green",
+    "crpd": "/path/to/CRPD"
+  },
+  "workspace": "/path/to/writable-workspace"
+}

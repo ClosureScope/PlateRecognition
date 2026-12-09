@@ -1,0 +1,99 @@
+{
+  "schema": "training-provenance-and-current-test-2",
+  "source_worktree": "feat-final",
+  "source_sha256": {
+    "runs/MODAL-YOLO-ARCHIVE-20261113/payload/train-20261112T121554Z-0ce51b71/framework/results.csv": "4b5979104eae6ffe3bd285fcc1d3b87a0c34bf4125b9a958cd34abe578f98f52",
+    "runs/MODAL-YOLO-ARCHIVE-20261113/payload/resume-epoch2-fixed-20261112-v1/framework/results.csv": "1d78eb5950ddc36e13da5de3ca23ce98f006cf8194a511409d8435dd28589b30",
+    "runs/MODAL-STATUS-20261114/framework-results.csv": "e3b714caa020c30fd84cc71483eb8f60c40bd8fd830c95d7e4c5c53d6e7c47cf",
+    "runs/FINAL-LOCAL-THROUGHPUT-v8/ocr-svtr-segment-01/epochs.jsonl": "566fcd6bacc156719473e0921f6694d1f10053f70ccfe434fb86dc56a00447fc",
+    "runs/FINAL-LOCAL-THROUGHPUT-v8/ocr-svtr-segment-01/config.json": "cc961c03e1b16972ffd70fc9075fc7bd14f379b289472d18a48f7a20332c0a67",
+    "runs/FINAL-LOCAL-THROUGHPUT-v8/ocr-svtr-segment-03/epochs.jsonl": "f90d60d9f2c25a6692f4c86588d4274f2d4cfd525010b2b3def19c31a5b22725",
+    "runs/FINAL-LOCAL-THROUGHPUT-v8/ocr-svtr-segment-03/config.json": "462809069897721722146676d88b2d33aca21d525b0c17aef44a37505b3fd7b7",
+    "runs/FINAL-LOCAL-THROUGHPUT-v8/ocr-svtr-segment-04/epochs.jsonl": "1b0d5d11779b75d923e491a2692e3bf8e513bc050db4751a144392944795a492",
+    "runs/FINAL-LOCAL-THROUGHPUT-v8/ocr-svtr-segment-04/config.json": "7fb13faef8e7040cdd11c5dbfab150cfbb3ab36820bb4c7eebe939905a466422",
+    "runs/FINAL-LOCAL-THROUGHPUT-v8/ocr-svtr-segment-05/epochs.jsonl": "f65f4ec4d89af7b0d04e0f30e3ec2d8a9180b35f4a77e7cad3574462557f8685",
+    "runs/FINAL-LOCAL-THROUGHPUT-v8/ocr-svtr-segment-05/config.json": "b7d5930672d595f8b3ce904d0ddab99838ba3c8fd2f6ba0c5e9905cfe6853b87",
+    "runs/FINAL-LOCAL-THROUGHPUT-v8/ocr-svtr-segment-06/epochs.jsonl": "a06a576872a2c9b639235b7c69edd6ece07eb76c9248925327de502ba24883fc",
+    "runs/FINAL-LOCAL-THROUGHPUT-v8/ocr-svtr-segment-06/config.json": "deb9d46a6c5a1fb23a590587ff534bdb9fa25a7eb6bd0d10288f4b57e03c1627",
+    "runs/MODAL-STATUS-20261114/status.json": "56485cd88eee8eb4157c6f36669dec48afbda71245ee40291cd573bd6621b618",
+    "runs/FINAL-LOCAL-THROUGHPUT-v8/ocr-svtr-segment-06/status.json": "0c68179b9960987b45ec2f195f3862a2fab229fc93ab688c4f2bcefead5ab3db",
+    "runs/FINAL-LOCAL-THROUGHPUT-v8/color-segment-01/epochs.jsonl": "450f6370f8304ca8dfbad284ef17f33c417a874edb34d9db4b16ade3da6b43d1",
+    "runs/FINAL-LOCAL-THROUGHPUT-v8/color-segment-02/epochs.jsonl": "4d010e1215787beac1d49cea4f22200135a746d941dc2a1a222b8b1043aee137"
+  },
+  "outputs_sha256": {
+    "yolo_epochs.csv": "beb44d6243cd65823e1aeffbe67a4257289d8b0eaef9b86d53578119bb2ee2bd",
+    "svtr_epochs.csv": "720f8a472ae8df973a2722dcf8d652fbc70722e37146285c2284266b1cdaf3de",
+    "color_epochs.csv": "15fb0fd3be480d6506794442a470f69a2735427ca7322e3ed170eef89cbeb1cb"
+  },
+  "selected_checkpoints": {
+    "yolo": {
+      "source_path": "runs/COMPARISON-FINAL-TEST-20261114/weights/yolo-epoch20.pt",
+      "sha256": "f7e822fe9cf3182d3e263c9842b163484f7f820b9ed2c72d991fdd558bfa923d"
+    },
+    "ocr-svtr": {
+      "source_path": "runs/COMPARISON-FINAL-TEST-20261114/weights/ocr-svtr.pt",
+      "sha256": "2adb89b7a03e244cdb849e3b78bfcf1c7d267419d79be081bf5ec99ed6c053f2"
+    }
+  },
+  "svtr_resume_lineage": [
+    {
+      "run": "ocr-svtr-segment-01",
+      "first_epoch": 1,
+      "last_epoch": 1,
+      "parent_epoch": null,
+      "parent_checkpoint_sha256": null
+    },
+    {
+      "run": "ocr-svtr-segment-03",
+      "first_epoch": 2,
+      "last_epoch": 6,
+      "parent_epoch": 1,
+      "parent_checkpoint_sha256": "a39a2733a23e9ff29779a0c2b67d3d746e72d5f45da89c376d1920d9b6a8459f"
+    },
+    {
+      "run": "ocr-svtr-segment-04",
+      "first_epoch": 7,
+      "last_epoch": 21,
+      "parent_epoch": 6,
+      "parent_checkpoint_sha256": "5806884bb7f3fa1bc68f2833894efedd96e22274f88fdecb26d67f86d6e113f2"
+    },
+    {
+      "run": "ocr-svtr-segment-05",
+      "first_epoch": 22,
+      "last_epoch": 86,
+      "parent_epoch": 21,
+      "parent_checkpoint_sha256": "7cbcdcca6df36f013acdda6fe274b23ede7624538e4dc3b387e5eefa5aaaca13"
+    },
+    {
+      "run": "ocr-svtr-segment-06",
+      "first_epoch": 87,
+      "last_epoch": 87,
+      "parent_epoch": 86,
+      "parent_checkpoint_sha256": "26519461fdd0a7bd2d3a8889cd63cae3637b207545dbeb2aec8d34f51956ff20"
+    }
+  ],
+  "training_state": {
+    "yolo": {
+      "completed_epochs": 41,
+      "interrupted_epoch": 42,
+      "state": "failed_or_interrupted",
+      "error": "KeyboardInterrupt()"
+    },
+    "svtr": {
+      "completed_epochs": 87,
+      "state": "completed",
+      "stop": "early_stopping"
+    }
+  },
+  "note": "TRAIN/VAL source identities and selected checkpoint lineage; current TEST entry is specified separately.",
+  "yolo_record_retention": {
+    "retained_through_epoch": 26,
+    "reason": "User-requested removal after replayed early stopping; source archive read-only",
+    "historical_training_state": "Unchanged source metadata, not a new training result"
+  },
+  "current_test": {
+    "pointer": "configs/evaluation/latest.json",
+    "metrics": "docs/metrics/test_metrics.json",
+    "version": "inference-20261117-boundary-v1"
+  }
+}

@@ -1,0 +1,15 @@
+* text=auto
+# Saved numerical evidence must retain the bytes used by source hashes.
+docs/metrics/*.csv -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+*.py text eol=lf
+*.md text eol=lf
+*.toml text eol=lf
+*.lock text eol=lf
+*.sh text eol=lf
+*.json text eol=lf
+*.yaml text eol=lf
+*.pt binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.pdf binary

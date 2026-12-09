@@ -1,0 +1,92 @@
+{
+  "common": {
+    "validate_every": 1,
+    "restore_best": true,
+    "lr_factor": 0.5,
+    "lr_scheduler": "reduce_on_plateau",
+    "lr_threshold_mode": "abs",
+    "reset_es_on_lr_reduction": true,
+    "warmup_epochs": 0,
+    "validation_source": "complete_real"
+  },
+  "ocr": {
+    "real": {
+      "monitor": "cer",
+      "mode": "min",
+      "min_delta": 0.0005,
+      "lr_monitor": "cer",
+      "lr_mode": "min",
+      "lr_threshold": 0.0005,
+      "min_epochs": 20,
+      "max_epochs": 1000,
+      "es_patience": 10,
+      "lr_patience": 6,
+      "lr_cooldown": 1,
+      "min_lr": 1e-06,
+      "checkpoint": {
+        "monitor": "cer",
+        "mode": "min"
+      }
+    }
+  },
+  "yolo": {
+    "real": {
+      "reset_es_on_lr_reduction": false,
+      "monitor": "bbox_map50_95",
+      "mode": "max",
+      "min_delta": 0.001,
+      "lr_monitor": "bbox_map50_95",
+      "lr_mode": "max",
+      "lr_threshold": 0.001,
+      "min_epochs": 20,
+      "max_epochs": 1000,
+      "es_patience": 10,
+      "lr_patience": 6,
+      "lr_cooldown": 2,
+      "min_lr": 1e-06,
+      "checkpoint": {
+        "monitor": "bbox_map50_95",
+        "mode": "max"
+      }
+    }
+  },
+  "optimizer": {
+    "ocr": {
+      "type": "AdamW",
+      "initial_lr": 5e-05,
+      "weight_decay": 0.01
+    },
+    "yolo": {
+      "type": "AdamW",
+      "initial_lr": 0.0001,
+      "weight_decay": 0.0005
+    },
+    "color": {
+      "type": "AdamW",
+      "initial_lr": 0.0003,
+      "weight_decay": 0.01
+    }
+  },
+  "color": {
+    "real": {
+      "monitor": "balanced_val_loss",
+      "mode": "min",
+      "min_delta": 0.0001,
+      "lr_monitor": "balanced_val_loss",
+      "lr_mode": "min",
+      "lr_threshold": 0.0001,
+      "min_epochs": 15,
+      "max_epochs": 1000,
+      "es_patience": 10,
+      "lr_patience": 8,
+      "lr_cooldown": 1,
+      "min_lr": 1e-05,
+      "checkpoint": {
+        "monitor": "balanced_accuracy",
+        "mode": "max",
+        "tie_breaker": "balanced_val_loss",
+        "tie_mode": "min"
+      }
+    }
+  }
+}

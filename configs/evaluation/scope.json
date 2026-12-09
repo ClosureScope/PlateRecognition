@@ -1,0 +1,20 @@
+{
+  "schema": "current-evaluation-scope-v1",
+  "active": [
+    {
+      "dataset": "final-v8",
+      "split": "test",
+      "scenes": 39128,
+      "targets": 39694,
+      "results": "docs/RESULTS.md"
+    }
+  ],
+  "models": [
+    "yolo-svtr",
+    "hyperlpr3",
+    "ppvehicle",
+    "easypr",
+    "nvidia"
+  ],
+  "interpretation": "Comparison covers the internal final-v8 TEST only; does not establish external-dataset generalization."
+}

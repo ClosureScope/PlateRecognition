@@ -1,0 +1,34 @@
+{
+  "policy": {
+    "cohort": "Complete frozen final-v8 TEST: 39128 scenes, 39694 targets; no sampling, exclusions or VAL inference",
+    "text": "Strict Unicode exact equality; no normalization, province/format priors, GT correction or TEST tuning",
+    "matching": "Text-blind maximum-cardinality polygon IoU >=0.5; all model-returned plate outputs count toward Precision, including empty text",
+    "exact_match": "Correct localized full plate numbers / all GT plates; identical denominator to e2e Recall",
+    "scene_all_correct": "Every GT plate localized and strictly correct, no extra predictions, no inference failure; empty negative scene correct only with zero outputs",
+    "failures": "Empty outputs, missing detections and per-image/per-crop failures count incorrect; CER uses empty text for failed OCR",
+    "color_precision": "Localized outputs assigned GT color without looking at text; unmatched outputs belong to unknown, also included in overall/source Precision. Color scene accuracy uses complete scenes containing that GT color",
+    "zero_support": "All requested groups retained; null metrics when denominator is zero",
+    "model_defaults": "Official preprocessing, model vocabulary, thresholds and supplied classifiers. Fixed-size official baseline resizing is explicitly retained"
+  },
+  "hyperlpr3": {
+    "type": "system",
+    "official": "https://github.com/szad670401/HyperLPR",
+    "version": "hyperlpr3==0.1.3 official 20230229 ONNX; official high detection level (640)",
+    "detect_level": 1
+  },
+  "ppvehicle": {
+    "type": "system",
+    "official": "https://github.com/PaddlePaddle/PaddleDetection/blob/release/2.8.1/deploy/pipeline/docs/tutorials/ppvehicle_plate_en.md",
+    "version": "release/2.8.1 PP-Vehicle: mot_ppyoloe_l_36e_ppvehicle + ch_PP-OCRv3_det_infer + ch_PP-OCRv3_rec_infer"
+  },
+  "easypr": {
+    "type": "system",
+    "official": "https://github.com/liuruoze/EasyPR",
+    "version": "Official master snapshot and bundled model/*.xml, no retraining"
+  },
+  "nvidia": {
+    "type": "ocr",
+    "official": "https://catalog.ngc.nvidia.com/orgs/nvidia/tao/models/lprnet",
+    "version": "deployable_onnx_v1.1/ch_lprnet_baseline18_deployable.onnx; official Chinese model and dict_ch.txt"
+  }
+}

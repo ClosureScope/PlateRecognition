@@ -1,0 +1,9 @@
+{
+  "population": "317555 real TRAIN candidate GT crops; not per-epoch sampled exposure",
+  "height_percentiles": {
+    "p10": 43,
+    "p90": 113
+  },
+  "training_records_sha256": "30c9d0fbe7aa8c458b22c5f5a5ac5b60a1a15738d2c4ab36d7c354b52c292512",
+  "split_manifest_sha256": "15ef4965ffb6b59471fd49dea32049c75bcf7bf422c48aa9df1396c4b3eb868e"
+}

@@ -1,0 +1,20 @@
+{
+  "ccpd2019": {
+    "file_id": "1rdEsCUcIUaYOVRkx5IMTRNA7PcGMmSgc",
+    "filename": "CCPD2019.tar.xz",
+    "format": "tar",
+    "source": "https://github.com/detectRecog/CCPD"
+  },
+  "ccpd2020": {
+    "file_id": "1m8w1kFxnCEiqz_-t2vTcgrgqNIv986PR",
+    "filename": "CCPD2020.zip",
+    "format": "zip",
+    "source": "https://github.com/detectRecog/CCPD"
+  },
+  "crpd": {
+    "file_id": "1IVWwG2LcdwaaD5rJXL-VEQgI3xozoHR7",
+    "filename": "CRPD.zip",
+    "format": "zip",
+    "source": "https://github.com/yxgong0/CRPD"
+  }
+}

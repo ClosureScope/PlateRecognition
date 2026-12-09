@@ -1,0 +1,9 @@
+{
+  "version": "inference-20261117-boundary-v1",
+  "records_sha256": "2fffefea4e262d1807d4d2431d3159916080ff028947198ce53fc70c625d4fcd",
+  "protocol_sha256": "740107438e32f1073e9d312af54e29d192f8bc00854df81934eaeec074f13d76",
+  "evaluation_source_manifest_sha256": "1de2e76cc0c27ed9ae56f3aa8834d088143176b5b67092c539301db87bce4091",
+  "method": "Authenticated cached detections/GT/unaffected outputs plus 138 actual boundary OCR/Color predictions, then full cohort aggregation.",
+  "source_identity_update": "current_source_sha256 identifies current files after CPU optimization, cleanup and predict CLI separation. Detection, boundary handling, recognition and scoring remain unchanged; scores, original protocol and per-scene records are unchanged. No new TEST evaluation performed.",
+  "metrics_sha256": "32526eebcd0d2f1ad565f6926a20e47a9363bf088dd76ee01e5178beaf9319be"
+}

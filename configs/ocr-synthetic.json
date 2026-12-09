@@ -1,0 +1,48 @@
+{
+  "schema": "ordinary-single-row-ocr-joint-tail-v4",
+  "seed": 2607,
+  "real_province_caps": {
+    "皖": 3000,
+    "川": 3000,
+    "苏": 3000
+  },
+  "A_target": 7000,
+  "province_floor": 1000,
+  "lengths": [
+    7,
+    8
+  ],
+  "styles": [
+    "blue:single",
+    "green:single",
+    "yellow:single"
+  ],
+  "repeated_characters_allowed": true,
+  "duplicate_texts_allowed": true,
+  "generation_augmentation": false,
+  "input_resize": false,
+  "fonts": {
+    "selected_atlas": {
+      "kind": "glyph_atlas",
+      "path": "path:glyph_atlas/atlas-index.json",
+      "index": 0,
+      "source": "https://github.com/Pengfei8324/chinese_license_plate_generator/tree/df4757f99e63d7180a59d6c2633f466a339b500b/font_model",
+      "license": "Repository MIT (copyright2020 leijd); third-party glyph assets, not an official font",
+      "license_path": "path:glyph_atlas/LICENSE",
+      "plate_typeface": true,
+      "preserve_one_cell": true,
+      "sha256": "02b557c7ade19249babf24fdd7357072256a5ab21631032d04ee3fa13acdbc80"
+    },
+    "silent_fallback": false
+  },
+  "real_selection_reference_epoch": 1,
+  "real_training_sampling": "dynamic each epoch; seed + epoch - 1; usage-aware",
+  "synthetic_training_membership": "one of five candidates per family; each preserves province and character multiset",
+  "pool_multiplier": 5,
+  "letter_floor": 3000,
+  "remaining_slots": "only letters, lowest mixed frequency first; exclude A; no other digit additions",
+  "digit_targets": {
+    "4": 10000
+  },
+  "layout_randomization": true
+}

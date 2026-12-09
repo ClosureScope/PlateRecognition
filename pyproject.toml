@@ -1,0 +1,58 @@
+[build-system]
+requires = ["setuptools>=78,<85", "wheel>=0.45,<1"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "plate-recognition"
+version = "0.1.0"
+description = "End-to-end Chinese single-row license plate recognition system"
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+  "numpy>=2.2,<3",
+  "opencv-python-headless>=4.11,<5",
+  "Pillow>=11,<13",
+  "PySide6-Essentials>=6.8,<7",
+]
+
+[project.scripts]
+plate-recognition = "plate_recognition.__main__:main"
+
+[dependency-groups]
+dev = ["pytest>=8.3,<10", "ruff>=0.11,<1"]
+neural = ["torch>=2.6,<3"]
+packaging = ["pyinstaller>=6.12,<7"]
+reports = ["typst>=0.13,<1"]
+
+[tool.uv]
+required-version = ">=0.9.0"
+default-groups = ["dev"]
+
+# Keep Linux/Windows neural installs CPU-only. CUDA is a separate reviewed change.
+[tool.uv.sources]
+torch = [
+  { index = "pytorch-cpu", marker = "sys_platform == 'linux' or sys_platform == 'win32'" },
+]
+
+[[tool.uv.index]]
+name = "pytorch-cpu"
+url = "https://download.pytorch.org/whl/cpu"
+explicit = true
+
+[tool.ruff]
+target-version = "py312"
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
+
+[tool.ruff.lint.isort]
+known-first-party = ["plate_recognition"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra --strict-markers"
+markers = [
+  "neural: requires uv sync --group neural",
+  "gui: exercises Qt with an offscreen platform in headless environments",
+]
