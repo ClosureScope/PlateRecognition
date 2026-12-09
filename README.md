@@ -97,27 +97,6 @@
 2. **原图透视矫正与 NativeSVTR**：保留原始预测四角在原图执行透视矫正（角点越界时使用边缘复制填充，不强行截断）。**NativeSVTR** 总特征步幅为高 8、宽 4，由 6 层局部窗口（4×8）注意力与 6 层轴向全局注意力交替提取序列特征，经 65 字符普通车牌词表与 CTC 贪心解码输出整牌。
 3. **独立 Color CNN 与输入尺度策略**：轻量三层下采样卷积网络经掩码全局池化，融合 6 维原始 RGB 均值 / 标准差统计量判别蓝、绿、黄三类底色，与文字分支完全解耦。两分支在训练与验证时均保留原生裁剪尺度并做 padding；推理时各自将裁剪高度等比约束至 **43–113 px**（取自 317,555 张真实训练裁剪的 P10–P90，低于下限双三次放大、高于上限面积插值缩小）。详见 [输入策略](docs/INPUT_POLICY.md)。
 
-<details>
-<summary><strong>展开查看三个网络的详细结构图</strong></summary>
-
-#### YOLO P2
-
-![YOLO P2 的高分辨率检测分支](assets/architecture-yolo.png)
-
-#### NativeSVTR
-
-![NativeSVTR 的低步幅特征提取、注意力和 CTC 解码](assets/architecture-svtr.png)
-
-#### Color CNN
-
-![Color CNN 将卷积特征和 RGB 统计量拼接后分类](assets/architecture-color.png)
-
-</details>
-
-| 大图原尺度重叠分块 | 训练裁剪高度分布与 P10–P90 区间 |
-| --- | --- |
-| ![原尺度重叠分块与全局去重](assets/architecture-tiles.png) | ![训练裁剪高度分布与 P10–P90 区间](assets/ocr-scale.png) |
-
 ### 训练采样平衡与长尾合成数据
 
 - **OCR 字符平衡与定向合成**：对高频省份（如 `皖`）及高频字母 `A` 执行联合下采样，同时面向长尾字符构建合成候选池——共 **8,297 个合成标签族**，每族预置 5 个候选底图，每轮抽取一个并按裁剪尺寸施加自适应强度的动态成像退化。
@@ -128,9 +107,24 @@
 
 ![黄、绿、蓝三类合成车牌的底图和两种动态退化结果](assets/synthetic.png)
 
-| Color 三类等量重采样 | YOLO 的 CCPD 子集配额 |
-| --- | --- |
-| ![三类真实车牌重采样前后的样本数](assets/color-sampling.png) | ![CCPD 各子集的样本数与 YOLO 每轮配额](assets/yolo-subsets.png) |
+<table>
+  <thead>
+    <tr>
+      <th width="50%">Color 三类等量重采样</th>
+      <th width="50%">YOLO 的 CCPD 子集配额</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td width="50%" align="center">
+        <img src="assets/color-sampling.png" width="100%" alt="三类真实车牌重采样前后的样本数">
+      </td>
+      <td width="50%" align="center">
+        <img src="assets/yolo-subsets.png" width="100%" alt="CCPD 各子集的样本数与 YOLO 每轮配额">
+      </td>
+    </tr>
+  </tbody>
+</table>
 
 ### 训练曲线与权重选择
 
